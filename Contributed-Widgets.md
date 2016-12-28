@@ -1,4 +1,4 @@
-* Countdown widget with icon & notification example:
+# Countdown widget with icon & notification example:
 
 ```lua
 -- Countdown widget
